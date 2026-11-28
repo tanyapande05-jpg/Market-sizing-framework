@@ -1,6 +1,6 @@
 ---
-name: "market-sizing-framework"
-description: "Use when sizing or understanding any market: TAM, SAM, SOM, demand urgency, money flow, market structure, or a VC-style market slide."
+Name: "market-sizing-framework"
+Description: "Use when sizing or understanding any market: TAM, SAM, SOM, demand urgency, money flow, market structure, or a VC-style market slide."
 ---
 
 # Market Sizing Framework (bottom-up, VC-style)
