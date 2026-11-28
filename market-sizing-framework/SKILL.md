@@ -37,27 +37,33 @@ Market = paying units × price per purchase × purchases per year
 2. What do they use or spend on today, including substitutes and doing nothing?
 
 **B. Demand signal**
+
 3. Urgency test (the gate): must-have or nice-to-have? Does it help them earn money, skill up, save time or transform their life? Who needs it now? Evidence: paid workarounds, budgets already set aside, repeat purchases, "what happens if you don't solve this?". If this fails, say so plainly before sizing anything.
 4. Across all platforms, how many people show interest (search, engage, review, discuss)? Number and %.
 5. What share of that interest sits in the sub-segment, and which part is urgent?
 
 **C. Money (TAM)**
+
 6. How big is the economy in money, split by sub-category? Real spend or imputed?
 7. Bottom-up: paying units × price × frequency. Does it match top-down within 2–3×?
 
 **D. Segment (SAM)**
+
 8. Which slice can the product, geography and channel serve? How much money?
 
 **E. Dynamics**
+
 9. How fast is the SAM growing? Is attention growing as fast as spend?
 10. Early, rising or mature? What is the "why now" trigger (policy, cost curve, tech or behaviour shift)?
 
 **F. Structure and money**
+
 11. Where is money concentrated, and who holds the power (power law)?
 12. Organised or fragmented? Needs digitisation? Who are the incumbents and channels?
 13. What share of each rupee/dollar can the company capture (take rate or margin)?
 
 **G. Your slice (SOM)**
+
 14. Given channels, CAC, conversion and sales cycle, what can be won in 3–5 years? Back-calculate customers per month needed.
 15. What does current traction prove or not prove about these assumptions?
 16. Which adjacent market comes next?
